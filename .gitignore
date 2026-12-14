@@ -1,0 +1,40 @@
+# Visual Studio : dossier de travail de l'IDE et réglages propres à chaque utilisateur
+.vs/
+ipch/
+*.user
+*.suo
+
+# Sorties de compilation (x64\Release, x64\Debug, Release, Debug...)
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+[Bb]uild/
+*.obj
+*.o
+*.pdb
+*.ipdb
+*.iobj
+*.ilk
+*.idb
+*.exp
+*.tlog
+*.lastbuildstate
+
+# Exécutables (Windows, puis Linux et macOS)
+*.exe
+ORYX-Cracker
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Éditeurs et systèmes d'exploitation
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
